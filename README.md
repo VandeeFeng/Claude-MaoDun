@@ -30,5 +30,5 @@ Claude 的模型可以对这句话生成很多解释和回答，对另一个民�
 >
 > via: https://zh.wikipedia.org/wiki/矛盾
 
-我很希望能有这样的模型出现 Claude-MaoDun-∞。或许它已经出现了，因为它被命名为 Anthropic，这就已经很矛盾了。
+我很希望能有 Claude-MaoDun-∞ 这样的模型出现。或许它已经出现了，因为它被命名为 Anthropic，这就已经很矛盾了。
 
