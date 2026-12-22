@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="title description">
+  <title id="title">Clawd with spear and shield</title>
+  <desc id="description">The orange pixel mascot hovers in place, holding a gray spear on the viewer's left and a gray shield on the right. Both carry the orange Claude sunburst.</desc>
+
+  <style>
+    .character { animation: hover 3.6s ease-in-out infinite; }
+    .spear { transform-origin: 101px 169px; animation: spear-sway 3.6s ease-in-out infinite; }
+    .shield { transform-origin: 280px 168px; animation: shield-sway 3.6s ease-in-out -0.3s infinite; }
+
+    @keyframes hover {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes spear-sway {
+      0%, 100% { transform: rotate(-9deg); }
+      50% { transform: rotate(-5deg); }
+    }
+    @keyframes shield-sway {
+      0%, 100% { transform: rotate(2deg); }
+      50% { transform: rotate(-2deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .character, .spear, .shield { animation: none; }
+      .spear { transform: rotate(-9deg); }
+      .shield { transform: rotate(2deg); }
+    }
+  </style>
+
+  <defs>
+    <!-- Mascot and sunburst reference: claude.com/product/claude-code -->
+    <path id="sunburst" fill="#D97757" d="M54.375 118.75L56.125 111L58.125 101L59.75 93L61.25 83.125L62.125 79.875L62 79.625L61.375 79.75L53.875 90L42.5 105.375L33.5 114.875L31.375 115.75L27.625 113.875L28 110.375L30.125 107.375L42.5 91.5L50 81.625L54.875 76L54.75 75.25H54.5L21.5 96.75L15.625 97.5L13 95.125L13.375 91.25L14.625 90L24.5 83.125L49.125 69.375L49.5 68.125L49.125 67.5H47.875L43.75 67.25L29.75 66.875L17.625 66.375L5.75 65.75L2.75 65.125L0 61.375L0.25 59.5L2.75 57.875L6.375 58.125L14.25 58.75L26.125 59.5L34.75 60L47.5 61.375H49.5L49.75 60.5L49.125 60L48.625 59.5L36.25 51.25L23 42.5L16 37.375L12.25 34.75L10.375 32.375L9.625 27.125L13 23.375L17.625 23.75L18.75 24L23.375 27.625L33.25 35.25L46.25 44.875L48.125 46.375L49 45.875V45.5L48.125 44.125L41.125 31.375L33.625 18.375L30.25 13L29.375 9.75C29.0417 8.625 28.875 7.375 28.875 6L32.75 0.750006L34.875 0L40.125 0.750006L42.25 2.625L45.5 10L50.625 21.625L58.75 37.375L61.125 42.125L62.375 46.375L62.875 47.75H63.75V47L64.375 38L65.625 27.125L66.875 13.125L67.25 9.125L69.25 4.375L73.125 1.87501L76.125 3.25L78.625 6.875L78.25 9.125L76.875 18.75L73.875 33.875L72 44.125H73.125L74.375 42.75L79.5 36L88.125 25.25L91.875 21L96.375 16.25L99.25 14H104.625L108.5 19.875L106.75 26L101.25 33L96.625 38.875L90 47.75L86 54.875L86.375 55.375H87.25L102.125 52.125L110.25 50.75L119.75 49.125L124.125 51.125L124.625 53.125L122.875 57.375L112.625 59.875L100.625 62.25L82.75 66.5L82.5 66.625L82.75 67L90.75 67.75L94.25 68H102.75L118.5 69.125L122.625 71.875L125 75.125L124.625 77.75L118.25 80.875L109.75 78.875L89.75 74.125L83 72.5H82V73L87.75 78.625L98.125 88L111.25 100.125L111.875 103.125L110.25 105.625L108.5 105.375L97 96.625L92.5 92.75L82.5 84.375H81.875V85.25L84.125 88.625L96.375 107L97 112.625L96.125 114.375L92.875 115.5L89.5 114.875L82.25 104.875L74.875 93.5L68.875 83.375L68.25 83.875L64.625 121.625L63 123.5L59.25 125L56.125 122.625L54.375 118.75Z" />
+  </defs>
+
+  <g class="character">
+    <g class="spear" shape-rendering="crispEdges">
+      <path fill="#37383C" d="M94 86h14v163h-3v5h-8v-5h-3Z" />
+      <path fill="#8B8D91" d="M97 93h5v151h-5Z" />
+      <path fill="#55575C" d="M89 88h24v12h-5v7H94v-7h-5Z" />
+      <path fill="#37383C" d="M97 22h8v8h5v8h5v9h5v11h5v18h-5v9h-7v8H89v-8h-7v-9h-5V58h5V47h5v-9h5v-8h5Z" />
+      <path fill="#B9BBBE" d="M99 32h4v8h6v9h5v11h5v14h-5v8h-7v6H95v-6h-7v-8h-5V60h5V49h5v-9h6Z" />
+      <path fill="#707278" d="M101 32h2v8h6v9h5v11h5v14h-5v8h-7v6h-6Z" />
+      <path fill="#46484D" d="M93 52h16v4h5v17h-5v5H93v-5h-5V56h5Z" />
+      <use href="#sunburst" transform="translate(91 55) scale(.16)" shape-rendering="geometricPrecision" />
+    </g>
+
+    <g id="clawd" transform="translate(91 118) scale(.85)" shape-rendering="crispEdges">
+      <path fill="#D97757" d="M180 120H160V160H140V120H100V160H80V120H60V160H40V80H0V40H40V0H200V40H240V80H200V160H180V120Z" />
+      <path fill="#141413" d="M80 20V40H60V20H80ZM180 20V40H160V20H180Z" />
+    </g>
+
+    <g class="shield" shape-rendering="crispEdges">
+      <path fill="#37383C" d="M279 135h30v5h20v6h12v63h-6v12h-8v11h-10v9h-11v7h-24v-7h-11v-9h-10v-11h-8v-12h-6v-63h12v-6h20Z" />
+      <path fill="#A6A8AB" d="M281 141h26v5h20v6h8v55h-6v12h-8v10h-10v7h-10v6h-14v-6h-10v-7h-10v-10h-8v-12h-6v-55h8v-6h20Z" />
+      <path fill="#676A70" d="M294 141h13v5h20v6h8v55h-6v12h-8v10h-10v7h-10v6h-7Z" />
+      <path fill="#494B50" d="M284 152h20v5h20v46h-6v11h-8v9h-10v7h-12v-7h-10v-9h-8v-11h-6v-46h20Z" />
+      <path fill="#51545A" d="M284 152h10v78h-6v-7h-10v-9h-8v-11h-6v-46h20Z" />
+      <path fill="#D9DADC" d="M257 156h4v4h-4Zm0 42h4v4h-4Zm70-42h4v4h-4Zm0 42h4v4h-4Zm-35 36h4v4h-4Z" />
+      <use href="#sunburst" transform="translate(272 166) scale(.352)" shape-rendering="geometricPrecision" />
+    </g>
+  </g>
+</svg>
